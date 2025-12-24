@@ -1,47 +1,34 @@
-# Frontend Foundation
+# Frontend Foundation — Auth Swap Demo
 
-A production-ready Next.js starter focused on architecture, swap-ability, and long-term maintainability.
+This repository demonstrates how to use the `frontend-foundation` template to swap authentication implementation.
 
-This repository is intended to be used as a template for real projects.
+## What this demo shows
 
----
+- Services depend on a stable state contract
+- Authentication implementation can be swapped
+- No UI or hook changes are required
 
-## What This Starter Solves
+### Cookie Auth
 
-- Prevents UI ↔ state coupling
-- Prevents UI ↔ transport coupling
-- Avoids opinionated tooling lock-in
-- Enables long-term evolution
+- Represents server-owned authentication
+- Client only knows logged-in or logged-out
+- No token visible to the client
 
----
+### JWT Auth
 
-## Tech Stack
+- Represents client-owned authentication
+- Token is explicitly stored and readable
+- Logout means removing the token
 
-- Next.js (App Router)
-- TypeScript (strict)
-- Tailwind CSS (token-driven)
-- Minimal dependencies
-- Zero runtime assumptions
+## Why This Matters
 
-Linting, CMS, and state libraries are deliberately excluded.
+This mirrors real-world state evolution:
+LocalStorage → Cookies → JWT → Something else
 
-All major systems are **replaceable by design**.
+Without rewriting the application.
 
----
+This repo intentionally focuses on ONE concern:
+**Authentication swap-ability**.
 
-## Documentation
-
-- [Architecture](docs/architecture.md)
-- [Tailwind Architecture](docs/tailwind-architecture.md)
-- [State and Data](docs/state-and-data.md)
-
-These explain the why, not just the how.
-
----
-
-## Who This Is For
-
-- Senior frontend engineers
-- Teams building long-lived products
-- Developers targeting global markets
-- Engineers who value architectural clarity
+Architecture details live in the template repo:
+[Frontend Foundation](https://github.com/NitinNair89/frontend-foundation)

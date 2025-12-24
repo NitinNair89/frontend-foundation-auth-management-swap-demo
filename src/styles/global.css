@@ -33,7 +33,7 @@
 
 @layer components {
 	.app-header {
-		@apply flex h-14 items-center justify-end px-6 bg-surface;
+		@apply flex h-14 items-center justify-between px-6 bg-surface;
 	}
 
 	.btn {
@@ -42,6 +42,26 @@
 
 	.btn-ghost {
 		@apply hover:bg-action-hover;
+	}
+
+	.btn-group {
+		.btn:last-of-type {
+			margin-left: 8px;
+		}
+
+		@apply flex items-center justify-between;
+	}
+
+	.btn {
+		@apply inline-flex items-center rounded-md border border-border-subtle px-3 py-1 text-sm text-primary transition;
+	}
+
+	.btn:hover {
+		@apply hover:bg-blue-600 hover:text-white;
+	}
+
+	.btn:focus {
+		@apply focus:bg-blue-600 focus:text-white border-none outline-offset-4 outline-blue-600;
 	}
 
 	.page-container {

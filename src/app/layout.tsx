@@ -13,13 +13,13 @@ export default function RootLayout({
 				<meta name="author" content="Nitin Chandran Nair" />
 				<meta
 					name="description"
-					content="Long-lived, swap-safe, production-grade frontend foundation"
+					content="Demonstrate authentication swapping (cookies → jwt) with zero UI changes"
 				/>
 				<meta
 					name="keywords"
-					content="frontend, template, foundation, nextjs, tailwind"
+					content="frontend, foundation, nextjs, tailwindcss, typescript, reactjs, jwt, cookie, jose"
 				/>
-				<title>Frontend Foundation Template</title>
+				<title>Frontend Foundation - Auth Swap Demo</title>
 			</head>
 			<body className="min-h-screen bg-surface text-primary">
 				<ThemeProvider>
