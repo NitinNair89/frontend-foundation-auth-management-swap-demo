@@ -11,8 +11,8 @@ This repository demonstrates how to use the `frontend-foundation` template to sw
 ### Cookie Auth
 
 - Represents server-owned authentication
-- Client only knows logged-in or logged-out
-- No token visible to the client
+- Cookie is explicitly stored and readable
+- Logout means removing the cookie
 
 ### JWT Auth
 
